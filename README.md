@@ -1,6 +1,7 @@
 # 360 环评写作 Skill
 
 [![skills.sh installs](https://skills.sh/b/leooooooliao/360-review-skill)](https://skills.sh/leooooooliao/360-review-skill)
+[![GitHub release downloads](https://img.shields.io/github/downloads/leooooooliao/360-review-skill/total?label=release%20downloads)](https://github.com/leooooooliao/360-review-skill/releases)
 
 把被评价人的真实工作产出，写成自然、客观、因人而异的中文 360 评价
 
